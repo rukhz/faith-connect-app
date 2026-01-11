@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "307990898474",
+    "project_id": "faith-connect-971d6",
+    "storage_bucket": "faith-connect-971d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307990898474:android:1900338fdb7769cf5be053",
+        "android_client_info": {
+          "package_name": "com.example.faith_connect"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "307990898474-lov3mblkrhleupv9b5s7ei2uo4d7g2hl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.faith_connect",
+            "certificate_hash": "5200b8b618b19a40161c65b6f4bcbf7fe43d27ec"
+          }
+        },
+        {
+          "client_id": "307990898474-gkuandrblv38k90nl8ingniovsqtri77.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIGTkmZVr-mJhuHtnozr1qiV_595qaWNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "307990898474-gkuandrblv38k90nl8ingniovsqtri77.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "307990898474-1ocs8hhr366lbkvnn3uo5ljlg6fifbpt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.faithConnect"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
